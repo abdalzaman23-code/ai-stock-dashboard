@@ -13,8 +13,7 @@ ticker = st.selectbox("Choose a company", ["AAPL", "MSFT", "TSLA"])
 period = st.selectbox("Historical period", ["6mo", "1y", "2y"])
 
 if st.button("Analyse Stock"):
-    data = yf.download(ticker, period=period, progress=False)
-
+   if st.button("Analyse Stock"):
     if data.empty:
         st.error("Stock data unavailable.")
     else:
