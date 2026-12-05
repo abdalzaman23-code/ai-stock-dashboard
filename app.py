@@ -4,7 +4,7 @@ yfinance==0.2.66
 pandas
 plotly
 st.set_page_config(page_title="AI Stock Dashboard", layout="wide")
-
+st.success("Dashboard is running!")
 st.title("📈 AI Stock Signal Dashboard")
 st.caption("Educational stock analysis only")
 
